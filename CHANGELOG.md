@@ -11,6 +11,28 @@ on [Keep a Changelog 1.1](https://keepachangelog.com/en/1.1.0/), and versions fo
 
 ## [Unreleased]
 
+## [0.6.2] - 2026-11-28
+
+Scope: Change Request CR-041 of the method project (release rc.7). Version bump: PATCH, an editorial update of the
+version table and of the Guide references, with no change of any obligation (VERSIONING §2.5). Written against: The
+Eiraman Guide 1.0.0-rc.7 (not measured). **Publish this release after the Guide, `role-profiles`, `tools`,
+`framework` and `site` of rc.7**, whose versions the table names. The date is the planned one; the publisher
+corrects it if the Do falls on another day.
+
+### Changed
+
+- `VERSIONING.md` section 1: the table follows the rc.7 release: Guide `1.0.0-rc.7`, translation `1.0.0-rc.7+it.1`,
+  framework `0.4.0`, registry `0.12.0` (breaking, below 1.0.0), AI Coordinator `0.21.6`, Digital Seniority map `0.5.2`,
+  local engines map `0.2.0`, tools `0.6.2`, site `0.12.0`, kit `0.11.0`, community `0.6.2`. The distribution of the
+  profile versions and the versions of the family files are those of registry 0.12.0 (they include `manager-ai`
+  `0.5.3`). `.github` stays at `0.3.0`: it lists no version and does not change in this release. The note under
+  the table now speaks of the release rc.7.
+- `VERSIONING.md` (section 2.7 on "not measured", example of the manifest fields, example of the `metodo` field),
+  `LICENSING.md` (example attribution) and `PATHWAYS.md` (version of the Guide the references follow): from
+  1.0.0-rc.6 to 1.0.0-rc.7. The section numbers of the Guide are those of rc.6 (no heading changed), so the
+  references of `PATHWAYS.md` do not move.
+- No announcement or news file exists in this repository (the releases 0.6.0 and 0.6.1 did not add one), so none is added.
+
 ## [0.6.1] - 2026-11-27
 
 Scope: Change Request CR-032 of the method project (follow-ups of the release Do-S35). Version bump: PATCH, an
@@ -264,7 +286,9 @@ restricted launch of 25 November 2026. It was not tagged; the version number was
 - At the launch, the link check of this repository first failed because the `.github` repository did not
   exist yet; it passed when re-run.
 
-[Unreleased]: https://github.com/eiraman/community/compare/v0.6.0...main
+[Unreleased]: https://github.com/eiraman/community/compare/v0.6.2...main
+[0.6.2]: https://github.com/eiraman/community/compare/v0.6.1...v0.6.2
+[0.6.1]: https://github.com/eiraman/community/compare/v0.6.0...v0.6.1
 [0.6.0]: https://github.com/eiraman/community/compare/v0.5.0...v0.6.0
 [0.5.0]: https://github.com/eiraman/community/compare/v0.4.3...v0.5.0
 [0.4.3]: https://github.com/eiraman/community/compare/v0.4.2...v0.4.3

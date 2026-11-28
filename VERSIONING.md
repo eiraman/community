@@ -23,23 +23,23 @@ heading of the repository's `CHANGELOG.md` must equal it (RELEASING.md, step 2).
 
 | Artifact | Repository | Version source | Current version |
 |---|---|---|---|
-| The Eiraman Guide | `guide` | Title block of `EIRAMAN-GUIDE.md` ("Version …") | `1.0.0-rc.6` |
-| Italian translation of the Guide | `guide`, `translations/it/` | The "Nota alla traduzione" at the top of `EIRAMAN-GUIDE.it.md`; its own changelog is `translations/it/CHANGELOG.md` | `1.0.0-rc.6+it.1` |
+| The Eiraman Guide | `guide` | Title block of `EIRAMAN-GUIDE.md` ("Version …") | `1.0.0-rc.7` |
+| Italian translation of the Guide | `guide`, `translations/it/` | The "Nota alla traduzione" at the top of `EIRAMAN-GUIDE.it.md`; its own changelog is `translations/it/CHANGELOG.md` | `1.0.0-rc.7+it.1` |
 | Historical specification 0.3 | `guide`, `history/` | Frozen copy, non-normative; no further versions | `0.3` |
-| Extended Framework | `framework` | `CHANGELOG.md` | `0.3.0` |
-| Each Role Profile | `role-profiles` | Field `versione` of `profilo.json`; the `Versione` line of `PROFILO.md` repeats it and must match | `0.2.1` (32 profiles), `0.3.0` (3: aws-operations, aws-security-engineer, databricks-ml-engineer), `0.3.1` (8: scrum-master-ai, technical-writer, utente-simulato, finops-forecast-budget, revisore-legale-compliance, revisore-architettura-cloud, revisore-architettura-applicativa-dati, revisore-test-qualita), `0.4.1` (4: analista-funzionale, revisore-privacy, revisore-sicurezza, security-officer), `0.5.0` (revisore-ai), `0.8.0` (facilitatore-design-thinking); the 49 profiles are followed by three templates: business-analyst `0.3.1`, user-persona `0.4.1`, `_modello/profilo.json` `0.2.1` |
-| Each family file (`FAMIGLIA.md`) | `role-profiles` | The `Versione` line of the `FAMIGLIA.md` of the family | `0.5.0` (governo, analisi-funzionale), `0.4.0` (aws, azure, finops, sviluppo), `0.3.0` (databricks, web-design) |
-| AI Coordinator profile | `role-profiles`, `controllore/` | `Versione` line of `CONTROLLORE.md` | `0.13.0` |
-| Digital Seniority map | `role-profiles`, `_seniority/` | Field `versione` of `seniority.json` | `0.2.1` |
-| Local engines map | `role-profiles`, `_seniority/` | Field `versione` of `motori-locali.json` | `0.1.1` |
-| Role Profiles registry, as a whole | `role-profiles` | `CHANGELOG.md` | `0.11.1` |
-| Tools | `tools` | `__version__` in each tool, printed by `--version`; one version for the repository | `0.4.0` |
-| Website eiraman.tech | `site` | `version` in `manifest.json`, set by `SITE_VERSION` in `generator/build.py` | `0.11.0` |
-| Kit (`kit/eiraman-kit.zip`) | `site` | `kit.version` in `manifest.json`, set by `KIT_VERSION` in `generator/build.py` | `0.10.0` |
-| Community documents | `community` | `CHANGELOG.md` | `0.6.1` |
+| Extended Framework | `framework` | `CHANGELOG.md` | `0.4.0` |
+| Each Role Profile | `role-profiles` | Field `versione` of `profilo.json`; the `Versione` line of `PROFILO.md` repeats it and must match | `0.3.1` (30 folders), `0.4.1` (14, the template business-analyst among them), `0.5.2` (interprete, superseded; security-officer), `0.5.3` (manager-ai), `0.6.1` (analista-funzionale, revisore-privacy, revisore-sicurezza), `0.9.2` (revisore-ai), `0.10.1` (facilitatore-design-thinking); the template user-persona is `0.5.1` and `_modello/profilo.json` is `0.2.2`; the registry `CHANGELOG.md` has the table of every profile |
+| Each family file (`FAMIGLIA.md`) | `role-profiles` | The `Versione` line of the `FAMIGLIA.md` of the family | `0.8.1` (governo), `0.5.1` (analisi-funzionale), `0.4.1` (aws, azure, finops, sviluppo), `0.3.1` (databricks, web-design) |
+| AI Coordinator profile | `role-profiles`, `controllore/` | `Versione` line of `CONTROLLORE.md` | `0.21.6` |
+| Digital Seniority map | `role-profiles`, `_seniority/` | Field `versione` of `seniority.json` | `0.5.2` |
+| Local engines map | `role-profiles`, `_seniority/` | Field `versione` of `motori-locali.json` | `0.2.0` |
+| Role Profiles registry, as a whole | `role-profiles` | `CHANGELOG.md` | `0.12.0` |
+| Tools | `tools` | `__version__` in each tool, printed by `--version`; one version for the repository | `0.6.2` |
+| Website eiraman.tech | `site` | `version` in `manifest.json`, set by `SITE_VERSION` in `generator/build.py` | `0.12.0` |
+| Kit (`kit/eiraman-kit.zip`) | `site` | `kit.version` in `manifest.json`, set by `KIT_VERSION` in `generator/build.py` | `0.11.0` |
+| Community documents | `community` | `CHANGELOG.md` | `0.6.2` |
 | Organisation defaults | `.github` | `CHANGELOG.md` | `0.3.0` |
 
-The versions of this table are those published up to 2026-11-27 and the follow-up releases of the same day: registry 0.11.1 (CI pin only; profile and family versions are those of 0.11.0) and community 0.6.1.
+The versions of this table are those of the release rc.7 of the method (Guide 1.0.0-rc.7), planned for 2026-11-28: registry 0.12.0 (breaking, below 1.0.0), tools 0.6.2, framework 0.4.0, site 0.12.0, kit 0.11.0 and community 0.6.2. `.github` stays at the version published on 2026-11-27.
 
 Notes:
 
@@ -153,7 +153,7 @@ with a second reviewer (GOVERNANCE §7).
 ### 2.7 Measurement of the method
 
 A version of the method is declared "not measured" until its measurement campaign is completed (Guide §15,
-"Measuring the method"). The measurement does not change a version number. The Guide 1.0.0-rc.6 is released "not
+"Measuring the method"). The measurement does not change a version number. The Guide 1.0.0-rc.7 is released "not
 measured".
 
 ## 3. Pre-release labels
@@ -200,7 +200,7 @@ gives their commit.
 | `role-profiles` CI | Tools | `TOOLS_REF` in `validate-profiles.yml`, the full commit SHA of a tools release |
 | `tools` CI | Registry | `PROFILES_REF` in `tests.yml`, the full commit SHA of a registry release |
 | `site` CI and build | Registry | `profiles.ref`, the full commit SHA of a registry release, with the registry version in a comment; read by `site-build.yml` and by `generator/build.py`, which refuses another checkout |
-| Each Role Profile | Method | Field `metodo` of `profilo.json`: "The Eiraman Guide <version>", optionally followed by "; §…" with the sections of the Guide the profile applies, for example "The Eiraman Guide 1.0.0-rc.6; §11" (from registry 0.11.0; the specification 0.3 is no longer named) |
+| Each Role Profile | Method | Field `metodo` of `profilo.json`: "The Eiraman Guide <version>", optionally followed by "; §…" with the sections of the Guide the profile applies, for example "The Eiraman Guide 1.0.0-rc.7; §11" (from registry 0.11.0; the specification 0.3 is no longer named) |
 | Extended Framework | Guide | The Guide version it is written against, stated in its `CHANGELOG.md` for each release |
 | Compatibility claims | Guide or profile format | A specific version, as TRADEMARK.md requires |
 
@@ -208,11 +208,11 @@ Example, the fields of the site manifest that name other artifacts (values are i
 
 ```json
 "guide_commit": "<commit of the guide repository the build used>",
-"guide_version": "1.0.0-rc.6",
+"guide_version": "1.0.0-rc.7",
 "kit": {
   "path": "kit/eiraman-kit.zip",
   "version": "<kit version>",
-  "bundled": {"guide": "1.0.0-rc.6", "guide_it": true, "specification": null,
+  "bundled": {"guide": "1.0.0-rc.7", "guide_it": true, "specification": null,
               "registry": "<registry version>", "ai_coordinator_profile": "<profile version>",
               "tools": null}
 }
